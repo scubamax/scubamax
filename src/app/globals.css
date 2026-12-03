@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-nunito), ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --color-brand-blue: #2563eb;
+  --color-brand-orange: #f97316;
+  --color-brand-green: #16a34a;
+  --color-brand-yellow: #facc15;
+  --color-brand-purple: #7c3aed;
+  --color-ink: #1e293b;
+  --color-paper: #f8fafc;
+  --animate-pop: pop 0.35s ease-out;
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-fade: fade 0.4s ease-out;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.92); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes fade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Odak görünürlüğü – klavye kullanıcıları için */
+:focus-visible {
+  outline: 3px solid var(--color-brand-orange);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.prose-kid p { margin: 0.5rem 0; line-height: 1.75; }
+.prose-kid ul { margin: 0.5rem 0; padding-left: 1.25rem; list-style: disc; }
+.prose-kid li { margin: 0.25rem 0; line-height: 1.6; }
+.prose-kid strong { color: #1d4ed8; }
