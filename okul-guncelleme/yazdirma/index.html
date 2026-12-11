@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Başarılı Beyinler</title>
+  <meta name="description" content="3. ve 4. sınıf için MEB programına uygun dijital eğitim platformu">
+  <link rel="icon" href="/assets/logo-3d.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="rays"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="floaters" id="floaters"></div>
+    <div class="stars"></div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/">
+      <img src="/assets/logo-3d.svg" alt="">
+      <span><b>Başarılı Beyinler</b><small>2, 3 ve 4. Sınıf</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="home">Ana Sayfa</a>
+      <a href="#/sinif/2" data-route="sinif2">2. Sınıf</a>
+      <a href="#/sinif/3" data-route="sinif3">3. Sınıf</a>
+      <a href="#/sinif/4" data-route="sinif4">4. Sınıf</a>
+      <a href="#/kitaplar" data-route="kitaplar">📚 Kitaplarım</a>
+      <a href="#/sinavlar" data-route="sinavlar" class="nav-exam">Sınavlar</a>
+      <a href="#/tahta" data-route="tahta">Tahta</a>
+      <a href="#/panel" data-route="panel">Panelim</a>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Konu ara…" autocomplete="off">
+      <kbd>/</kbd>
+    </form>
+    <a class="who" id="who" href="#/panel" title="Profil"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="app" class="app"><div class="loading"><div class="spinner"></div>Yükleniyor…</div></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="f-brand"><img src="/assets/logo-3d.svg" alt="Başarılı Beyinler logosu"><div><b>Başarılı Beyinler</b><span>2, 3 ve 4. Sınıf Dijital Eğitim Platformu</span></div></div>
+      <div class="f-note">Bütün veriler bilgisayarınızdaki <b>OKUL\VERİ</b> klasöründe tutulur. Konu videoları YouTube kanallarından (tonguç, İlkokul Destek Akademisi, TRT Çocuk ve diğerleri) resmi gömme özelliğiyle gösterilir; haklar kanal sahiplerine aittir. Sorular ve ders anlatımları platform için özgün olarak hazırlanmıştır.</div>
+      <div class="row"><a class="btn ghost small" href="#/hakkinda">Hakkında ve kaynaklar</a><a class="btn ghost small" href="#/yonetim">🔒 Öğretmen / Veli</a></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="/app.js"></script>
+  <script src="/etkinlik.js"></script>
+  <script src="/hafta.js"></script>
+  <script src="/bilsem.js"></script>
+  <script src="/bilsem-ders.js"></script>
+  <script src="/sinav.js"></script>
+  <script src="/yazdir.js"></script>
+  <script src="/kitap.js"></script>
+  <script src="/tahta.js"></script>
+  <script src="/yonetim.js"></script>
+</body>
+</html>
